@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paolino Paperino - Wikipedia</title>
+    <style>
+        /* Stili generali base (stile Wikipedia) */
+        body {
+            font-family: sans-serif;
+            background-color: #eaecf0;
+            margin: 0;
+            padding: 0;
+            color: #202122;
+            line-height: 1.6;
+        }
+
+        /* Contenitore principale */
+        #content {
+            background-color: #ffffff;
+            border: 1px solid #a7d7f9;
+            max-inline-size: 1000px;
+            margin: 20px auto;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        /* Tipografia */
+        h1 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            font-weight: normal;
+            border-block-end: 1px solid #a2a9b1;
+            margin-block-end: 0.25em;
+            padding-block-end: 0;
+            font-size: 2em;
+        }
+        h2 {
+            font-family: 'Linux Libertine', Georgia, Times, serif;
+            font-weight: normal;
+            border-block-end: 1px solid #a2a9b1;
+            margin-block-start: 1.5em;
+            margin-block-end: 0.5em;
+        }
+        h3 {
+            font-size: 1.2em;
+            margin-block-start: 1.5em;
+        }
+        p {
+            margin: 0.5em 0;
+        }
+        a {
+            text-decoration: none;
+            color: #0645ad;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Disambiguazione (Nota in cima) */
+        .hatnote {
+            font-style: italic;
+            margin-block-end: 15px;
+            font-size: 0.9em;
+            color: #222;
+        }
+
+        /* Infobox */
+        .infobox {
+            float: inline-end;
+            inline-size: 300px;
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            margin: 0.5em 0 1em 1em;
+            padding: 0.2em;
+            font-size: 0.9em;
+        }
+        .infobox th {
+            background-color: #b0c4de;
+            text-align: center;
+            padding: 5px;
+            font-size: 1.1em;
+        }
+        .infobox td {
+            padding: 5px;
+            border-block-start: 1px solid #eaecf0;
+        }
+        .infobox td:first-child {
+            font-weight: bold;
+            inline-size: 35%;
+        }
+
+        /* Indice (TOC) */
+        .toc {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            display: inline-block;
+            padding: 15px;
+            margin-block-start: 1em;
+            margin-block-end: 1em;
+            font-size: 0.95em;
+        }
+        .toc h2 {
+            font-family: sans-serif;
+            font-size: 1em;
+            border: none;
+            margin: 0 0 10px 0;
+            font-weight: bold;
+            text-align: center;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-inline-start: 20px;
+            margin: 0;
+        }
+        .toc ul li {
+            margin-block-end: 5px;
+        }
+        .toc > ul {
+            padding-inline-start: 0;
+        }
+
+        /* Immagini */
+        .thumb {
+            float: inline-end;
+            margin: 0.5em 0 1.3em 1.4em;
+            border: 1px solid #c8ccd1;
+            background-color: #f8f9fa;
+            padding: 3px;
+        }
+        .thumb.left {
+            float: inline-start;
+            margin: 0.5em 1.4em 1.3em 0;
+        }
+        .thumb img {
+            max-inline-size: 100%;
+            block-size: auto;
+            border: 1px solid #c8ccd1;
+        }
+        .thumbcaption {
+            font-size: 0.85em;
+            padding: 3px;
+            line-height: 1.4;
+        }
+        .placeholder-img {
+            background-color: #ddd;
+            color: #555;
+            text-align: center;
+            padding: 20px 0;
+            font-style: italic;
+        }
+
+        /* Responsive */
+        @media (max-inline-size: 768px) {
+            #content {
+                margin: 0;
+                padding: 15px;
+                border: none;
+            }
+            .infobox, .thumb {
+                float: none;
+                inline-size: 100%;
+                margin: 1em 0;
+            }
+            .toc {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div id="content">
+
+    <div class="hatnote">
+        Questa voce tratta di Paolo Castaldo. Per altri significati, vedi <a href="#">Paperino (disambigua)</a>.
+    </div>
+
+    <h1>Paolino Paperino</h1>
+
+    <!-- Infobox Laterale -->
+    <table class="infobox">
+        <tr>
+            <th colspan="2">Paolino Paperino</th>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center; padding: 10px;">
+                <img src="pics jpg/pic15.jpg" alt="Foto profilo Paperino" style="inline-size: 100%; block-size: auto;">
+            </td>
+        </tr>
+        <tr>
+            <td>Nome completo</td>
+            <td>Paolo Castaldo</td>
+        </tr>
+        <tr>
+            <td>Nascita</td>
+            <td><a href="#">1 maggio</a> <a href="#">2008</a><br><a href="#">Prato</a>, <a href="#">Italia</a></td>
+        </tr>
+        <tr>
+            <td>Professione</td>
+            <td>Musicista, filosofo, politico, terrorista</td>
+        </tr>
+        <tr>
+            <td>Ideologia</td>
+            <td>Estrema destra (inizialmente) / Comunista (attualmente)</td>
+        </tr>
+        <tr>
+            <td>Affiliazioni</td>
+            <td>Lega Lombardia (ex), Paperi, democrazia e libertà</td>
+        </tr>
+    </table>
+
+    <p><b>Paolo Castaldo</b> (AFI: ˈpa.o.lo kasˈtal.do), spesso italianizzato in <b>Paperino</b> (<a href="#">Prato</a>, <a href="#">1 maggio 2008</a>) è un <a href="#">musicista</a>, <a href="#">filosofo</a>, <a href="#">politico</a> e <a href="#">terrorista</a> <a href="#">italiano</a>.</p>
+
+    <!-- Indice (TOC) -->
+    <div class="toc">
+        <h2>Indice</h2>
+        <ul>
+            <li><a href="#primi-anni">1 I primi anni</a></li>
+            <li><a href="#pistolero">2 Pistolero del far west</a></li>
+            <li><a href="#cattolicesimo">3 Rapporto con il Cattolicesimo</a>
+                <ul>
+                    <li><a href="#avvicinamento">3.1 Avvicinamento al Cattolicesimo</a></li>
+                    <li><a href="#allontanamento">3.2 Allontanamento dal Cattolicesimo</a></li>
+                </ul>
+            </li>
+            <li><a href="#artista">4 Paperino (artista musicale)</a>
+                <ul>
+                    <li><a href="#inizi-musicali">4.1 Gli inizi</a></li>
+                    <li><a href="#batteria">4.2 Studio della batteria</a></li>
+                    <li><a href="#chitarra">4.3 Chitarra e producer</a></li>
+                </ul>
+            </li>
+            <li><a href="#politica">5 Paperino (filosofo e politico comunista)</a>
+                <ul>
+                    <li><a href="#influenze">5.1 Influenze Ideologiche e Prima Formazione</a></li>
+                    <li><a href="#potere">5.2 Presa del potere</a></li>
+                    <li><a href="#transizione">5.3 Transizione di ideologia e perdita della carica di governo</a></li>
+                    <li><a href="#questione-ebraica">5.4 Sulla questione ebraica</a></li>
+                </ul>
+            </li>
+            <li><a href="#paperone">6 Paperone</a></li>
+            <li><a href="#disambigua">7 Voci correlate (Disambigua)</a></li>
+        </ul>
+    </div>
+
+    <h2 id="primi-anni">I primi anni</h2>
+    <p>Paolino Paperino (1 maggio 2008 - oggi), noto più formalmente come Paolo Castaldo, nacque all’Ospedale di <a href="#">Prato</a>, da un’umile famiglia pugliese-campana, ultimo di quattro figli, ma anche di importanza. Viola come una melanzana, di peso 4.6kg - insomma, grande quanto una patata capellona un po’ cresciuta - non faceva molto oltre a piangere, presentandosi già come la scocciatura che si sarebbe poi dimostrato essere. “Un po’ bruttino e schiacciato”, il commento della madre.</p>
+    
+    <div class="thumb left" style="inline-size: 250px;">
+        <img src="pics jpg/pic1.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">Paperinino appena nato.</div>
+    </div>
+    <div style="clear: both;"></div>
+
+    <p>Tuttavia, nonostante questo inizio un po’ deludente, è cresciuto.</p>
+
+    <div class="thumb left" style="inline-size: 250px;">
+        <img src="pics jpg/pic2.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">Sexy Paperinino</div>
+    </div>
+    <div style="clear: both;"></div>
+
+    <h2 id="pistolero">Pistolero del far west</h2>
+    <p>Più in là con l’età iniziò con la sua grande carriera da pistolero del far west, spaventando tutti i poveri sventurati che avevano la sfortuna di trovarsi sulla sua strada. Per quanto fosse sicuramente temibile come soggetto, la sua magnanimità e pacatezza, già presente in così tenera età, portava il popolo comune e anche quello più altolocato ad amarlo.</p>
+
+    <h2 id="cattolicesimo">Rapporto con il Cattolicesimo</h2>
+    
+    <h3 id="avvicinamento">Avvicinamento al Cattolicesimo</h3>
+    <p>Essendo cresciuto in una famiglia estremamente <a href="#">cattolica</a>, Paperino in tenera età arrivò ad associarsi con la <a href="#">Chiesa Cattolica</a>, contribuendo attivamente in molteplici modi: la frequenza costante dell’ambiente chiericale tutte le domeniche era solo uno dei modi, per spaziare all’apprendimento sulla figura di Gesù, l’esistenza della vita dopo la morte e la negazione fortemente sentita del sesso.</p>
+    <p>Fu inoltre prolungata la sua associazione all’interno della Chierichetti S.P.A, che gli permise di sviluppare un incredibile tolleranza sia al caldo, date le vesti pesanti indossate in piena estate, che alle discutibili opinioni della Chiesa.</p>
+
+    <h3 id="allontanamento">Allontanamento dal Cattolicesimo</h3>
+    <p>Successivamente, nei primi anni dell’adolescenza, con lo svilupparsi del lobo frontale di Paperino (nonostante tuttora tale crescita cerebrale sia ridotta), cominciò a distaccarsi dalle idee del Cattolicesimo, dichiarandosi apertamente <a href="#">ateo</a> e avvicinandosi più a una visione <a href="#">stoica</a> della vita. Alcune sue celebri citazioni, risalenti al periodo della prima adolescenza, recitano:</p>
+    <ul>
+        <li><i>“Non è vero che abbiamo poco tempo: la verità è che ne perdiamo molto”</i> - pensiero sviluppato in un momento di profonda riflessione durante la defecazione mentre scorreva <a href="#">Tik Tok</a>.</li>
+        <li><i>“Due cose riempiono l'animo di ammirazione e di riverenza sempre nuova e crescente, quanto più spesso e più a lungo se ne occupa: il cielo stellato sopra di me, e la legge morale in me”</i> - disse Paperino mentre picchiava a sangue un nord-africano.</li>
+        <li><i>“La parola d'ordine è una sola, categorica e impegnativa per tutti, essa già trasvola e accende i cuori dalle Alpi all'oceano Indiano: vincere. E vinceremo!!”</i> - disse Paperino durante una partita di beach volley.</li>
+    </ul>
+
+    <h2 id="artista">Paperino (artista musicale)</h2>
+
+    <h3 id="inizi-musicali">Gli inizi</h3>
+    <p>Cresciuto in una famiglia dedita al mondo musicale, Paperino venne a contatto fin da subito con vari generi e sviluppò velocemente un proprio gusto. Questo apprezzamento generale scese certamente quando, intorno al 2016, cominciò ad appassionarsi a generi di musica controversi, quali il pop italiano (ricordiamo il suo periodo <a href="#">Fabio Rovazzi</a> con <i>Andiamo a Comandare</i>), Razihel con <i>Falcon Punch</i>, il dance pop e <a href="#">k-pop</a>. In particolare, per quest’ultimo, cominciò ad ascoltare <i>Gangnam Style</i> a ripetizione per mesi, creando nella sua amata famiglia uno sconforto difficile da descrivere e il sospetto fondato che ci fosse qualche tratto dello spettro autistico nel piccolo Paperino (voci successivamente smentite).</p>
+    <p>La prima educazione musicale, impartita con la chitarra classica dalla sorella maggiore, fu fallimentare; di fatti il disturbo di attenzione e i continui richiami da parte della docente, fino alle punizioni fisiche, finirono per rendere Paperino frustrato e a porre fine al suo primo percorso educativo musicale.</p>
+
+    <h3 id="batteria">Studio della batteria</h3>
+    <p>Nella prima adolescenza Paperino iniziò a mostrarsi particolarmente vivace e a detta di alcuni “casinista”. Questa energia repressa, unita alla sua passione per il K-pop, trovò lo sfogo ideale nello studio autodidatta della batteria. Le sue abilità si manifestarono in performance energetiche che spesso causavano frequenti richiami dei vicini e dei carabinieri.</p>
+
+    <div class="thumb right" style="inline-size: 300px;">
+        <img src="pics jpg/pic3.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">Il kit di batteria elettronica utilizzato nei primi anni di studio.</div>
+    </div>
+
+    <h3 id="chitarra">Chitarra e producer</h3>
+    <p>Nel pieno dell’adolescenza, a causa della sua dipendenza dalla pornografia, realizzò di dover apprendere meglio l’arte della masturbazione femminile e della stimolazione clitoridea (meglio conosciuto come “fingerstyle”). Per questo motivo, con l’obiettivo di migliorare la manualità e la coordinazione delle dita, decise di riprendere lo studio della chitarra, questa volta con un approccio diverso. Abbandonando la chitarra classica, si dedicò all’osservazione compulsiva e ossessiva delle tecniche chitarristiche dei <a href="#">Polyphia</a> (N.B.: l’idolatria per il chitarrista Tim Henson fanno sospettare che Paperino sia un omosessuale represso).</p>
+    
+    <div class="thumb left" style="inline-size: 250px;">
+        <img src="pics jpg/pic4.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">Paperino in fase produttiva.</div>
+    </div>
+
+    <p>La passione per la chitarra elettrica fece nascere inoltre un interesse per la produzione musicale, tra cui risaltano delle tracce inedite quali: <i>midnight solo</i>, <i>giustina gay</i>, <i>the way i see her</i>, <i>you</i>, <i>fool</i>, <i>cool melody</i>, <i>jdbsc</i>, <i>sick solo</i>, <i>godddddamn</i>, <i>hell yeah</i>, <i>emo progetto finale</i>.</p>
+    <p>Successivamente i gusti musicali di Paperino si sono ampliati notevolmente in varietà e complessità: ha abbandonato progressivamente i filoni musicali più mainstream in favore di artisti underground tra cui spiccano: <a href="#">The Beatles</a>, <a href="#">JPEGMAFIA</a>, <a href="#">Fabrizio De Andrè</a>, TLC, Fedez, Tyler the Creator, Sal Da Vinci, Falling in Reverse.</p>
+    <p>Attualmente il proseguimento dello studio autodidatta della produzione musicale è stato inibito a causa della crisi dei chip indotta dall’AI e dell’età del suo computer.</p>
+    <div style="clear: both;"></div>
+
+    <h2 id="politica">Paperino (filosofo e politico comunista)</h2>
+
+    <h3 id="influenze">Influenze Ideologiche e Prima Formazione</h3>
+    <p>L’ideologia politica di Paperino ha avuto due principali forme di ispirazione: la Chiesa Cattolica e TikTok. Nonostante la sua successiva deriva verso posizioni estremiste, l'imprinting iniziale fu segnato da un'educazione cattolica tradizionale, che fornì a Paperino un'ossatura morale rigida e un approccio dogmatico alle questioni sociali.</p>
+    <p>Parallelamente, la rapida immersione nell'ambiente digitale di TikTok, con i suoi contenuti brevi, polarizzanti e spesso privi di contestualizzazione, funse da catalizzatore per la sua radicalizzazione. La piattaforma divenne il canale principale attraverso cui assimilò e veicolò messaggi politici semplificati e carichi di emotività, che favorirono un rapido abbraccio a posizioni di estrema destra.</p>
+    <p>Il suo percorso ideologico non fu lineare, ma si manifestò inizialmente con una decisa adesione al <a href="#">neofascismo</a> e a un nazionalismo esasperato. Questo fu evidente fin dalle sue prime mosse politiche all'interno del contesto scolastico.</p>
+
+    <h3 id="potere">Presa del potere</h3>
+    <p>Il 9 ottobre 2023 viene eletto come nuovo segretario della Lega Lombardia con 23 voti, rappresentante l’ala fascista della sua classe scolastica.</p>
+    <p>I suoi ideali includono l’omofobia, l’antisemitismo e il razzismo contro le etnie nord-africane. In questo modo e col suo immancabile carisma riesce a ottenere la maggioranza.</p>
+    
+    <div class="thumb right" style="inline-size: 300px;">
+        <img src="pics jpg/pic6.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">Foto celebrativa dell'elezione a segretario.</div>
+    </div>
+
+    <div class="thumb left" style="inline-size: 250px;">
+        <img src="pics jpg/pic7.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">Paperino nel 1939.</div>
+    </div>
+
+    <p>Un elemento chiave del fascino esercitato da Paperino sul popolo si trovava nel suo costante fare appello all'orgoglio nazionale. Non ha un peso ideologico, ma rappresenta un punto nodale della sua formazione culturale, l'opera del <i>"Mein Kampf”</i> di <a href="#">Adolf Hitler</a>.</p>
+    <div style="clear: both;"></div>
+
+    <h3 id="transizione">Transizione di ideologia e perdita della carica di governo</h3>
+    <p>Un ruolo cruciale in questa transizione fu giocato da <a href="#">Fullmetal Alchemist</a> e dalla sorella maggiore, nota per essere una convinta militante di movimenti giovanili di ispirazione <a href="#">comunista</a>.</p>
+    
+    <div class="thumb left" style="inline-size: 250px;">
+        <img src="pics jpg/pic8.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">Sessione di rieducazione ideologica familiare.</div>
+    </div>
+
+    <p>Sebbene il cambiamento di Paperino fosse primariamente tattico e dettato dall'opportunismo politico, la costante e insistente influenza della sorella contribuì a fornirgli la retorica e la terminologia necessarie per la sua "riconversione". Questo cambio di ideologia però risultò inefficace per farsi rieleggere come segretario di stato.</p>
+    <p>Attualmente Paperino è anti-capitalista, denuncia lo sfruttamento dei lavoratori, ed è fortemente pro-palestinese, pur mantenendo un velo di ambiguità sulla retorica nazionalsocialista e razzista.</p>
+    
+    <div class="thumb right" style="inline-size: 250px;">
+        <img src="pics jpg/pic9.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">CommunistFuckingDuck.</div>
+    </div>
+
+    <p>Ormai da tempo noto alle forze dell'ordine per l'appartenenza a organizzazioni di natura anarchica e sovversiva, in un primo momento della sua militanza nel gruppo "Paperi, democrazia e libertà" è stato la mente degli attentati contro la sede del partito di estrema destra noto come "Il Senato".</p>
+    <p>Dopo la famosa "notte delle lattine di Monsters", egli è stato catturato e incarcerato presso il carcere di Regina Coeli e sottoposto a carcere duro. Durante il lungo periodo di carcerazione preventiva ha prodotto le sue opere principali, tra cui opere in cui si condensa il pensiero paperiniano, come <i>Siamo paperi o merde vendute allo stato?</i>.</p>
+    <div style="clear: both;"></div>
+
+    <h3 id="questione-ebraica">Sulla questione ebraica</h3>
+    <div class="thumb left" style="inline-size: 200px;">
+        <img src="pics jpg/pic10.jpg" style="inline-size: 100%; block-size: auto;">
+        <div class="thumbcaption">Avviso di taglia su Paolino Paperino.</div>
+    </div>
+    
+    <p>Nonostante il passato antisemita e l'ammirazione per Benito Mussolini, Paperino si presenta attualmente come un forte sostenitore del movimento anti-israeliano e anti-americano. La sua critica al sionismo e il sostegno alla Palestina, pur nel comunismo, usano retoriche che, pur non apertamente antisemite, sfruttano stereotipi nazionalsocialisti contro "poteri forti" ed élite economiche. Ciò gli permette di mantenere un seguito estremista, presentandosi come difensore degli oppressi. Le testate giornalistiche e i servizi segreti di intelligence americana hanno segnalato Paperino come un potenziale terrorista e un pericolo per lo stato.</p>
+    <div style="clear: both;"></div>
+
+    <h2 id="paperone">Paperone</h2>
+    <p>Il 1 Maggio 2026 il Paperino si è reso responsabile ai sensi dell'articolo 270 del codice penale, che prevede che chiunque nel territorio dello Stato promuove, costituisce, organizza o dirige associazioni dirette e idonee a sovvertire violentemente gli ordinamenti economici o sociali costituiti nello Stato ovvero a sopprimere violentemente l’ordinamento politico e giuridico dello Stato, è punito con la reclusione da cinque a dieci anni, è punito con la reclusione da uno a tre anni.</p>
+    <p><i>Papero 2: Electric Boogaloo.</i><br>Ora è nel prime.</p>
+
+    <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-block-start: 20px;">
+        <img src="pics jpg/pic11.jpg" style="inline-size: 100%; block-size: auto;">
+        <img src="pics jpg/pic12.jpg" style="inline-size: 30%; block-size: auto;">
+        <img src="pics jpg/pic13.jpg" style="inline-size: 30%; block-size: auto;">
+        <img src="pics jpg/pic14.jpeg" style="inline-size: 30%; block-size: auto;">
+        <img src="pics jpg/pic17.jpg" style="inline-size: 30%; block-size: auto;">
+    </div>
+    <p style="text-align: center; font-size: 0.85em; color: #555;">Il drip indiscusso.</p>
+
+    <h2 id="disambigua">Note e Voci correlate (Disambigua)</h2>
+    <ul>
+        <li><b>Personaggi</b>
+            <ul>
+                <li><a href="https://it.wikipedia.org/wiki/Paperino" target="_blank">Paperino</a>, il nome italiano del popolare personaggio Disney Donald Duck.</li>
+                <li><a href="https://it.wikipedia.org/wiki/Paperina" target="_blank">Paperina</a>, il nome italiano di Daisy Duck, la fidanzata di Paperino.</li>
+            </ul>
+        </li>
+        <li><b>Luoghi</b>
+            <ul>
+                <li><a href="https://it.wikipedia.org/wiki/Paperino_(Prato)" target="_blank">Paperino (Prato)</a>, una frazione (suddivisione) del comune di Prato, nella regione Toscana, Italia.</li>
+            </ul>
+        </li>
+        <li><b>Aziende</b>
+            <ul>
+                <li>Paolino Paperino S.P.A - società e brand italiana, conosciuta per produzione che spazia dalle testate nucleari all’intimo femminile.</li>
+            </ul>
+        </li>
+        <li><b>Altri usi</b>
+            <ul>
+                <li><a href="https://it.wikipedia.org/wiki/Piaggio_Paperino" target="_blank">Piaggio Paperino</a> – prototipo di motoscooter della Piaggio.</li>
+                <li><a href="https://it.wikipedia.org/wiki/Paolino_Paperino_Band" target="_blank">Paolino Paperino Band</a> – gruppo musicale.</li>
+                <li>Paperino (insulto)</li>
+            </ul>
+        </li>
+        <li><b>Risorse Multimediali</b>
+            <ul>
+                <li><a href="https://www.youtube.com/watch?v=q6ut352n-dg" target="_blank">Paperino e ... (Video YouTube)</a></li>
+            </ul>
+        </li>
+    </ul>
+    
+</div>
+
+</body>
+</html>
